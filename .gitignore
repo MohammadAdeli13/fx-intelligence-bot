@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/processed/
+data/live/
+!data/models/model1_bundle.joblib
