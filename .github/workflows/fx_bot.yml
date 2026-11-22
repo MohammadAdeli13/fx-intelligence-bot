@@ -38,9 +38,9 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: data/live
-          key: fx-bot-state-${{ github.run_id }}
+          key: fx-bot-state-v2-${{ github.run_id }}
           restore-keys: |
-            fx-bot-state-
+            fx-bot-state-v2-
 
       - name: Run Archiver + RSS Bot + T-30m Calendar Alerts
         env:
@@ -67,4 +67,4 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: data/live
-          key: fx-bot-state-${{ github.run_id }}
+          key: fx-bot-state-v2-${{ github.run_id }}
