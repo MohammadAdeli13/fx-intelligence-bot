@@ -3,9 +3,9 @@ name: FX Live Alert Bot (Model 1A + Calendar)
 on:
   schedule:
     # دوشنبه تا جمعه: ساعات اروپا و آمریکا هر ۱۵ دقیقه (06:00 - 21:45 UTC)
-    - cron: "*/15 6-21 * * 1-5"
+    - cron: "7,22,37,52 6-21 * * 1-5"
     # دوشنبه تا جمعه: سشن آسیا هر ۳۰ دقیقه (00:00 - 05:30 UTC)
-    - cron: "0,30 0-5 * * 1-5"
+    - cron: "7,37 0-5 * * 1-5"
   workflow_dispatch: # برای اجرای دستی و تست آنی از صفحه Actions
 
 permissions:
